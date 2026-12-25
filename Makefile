@@ -2,8 +2,8 @@
 
 IMAGE_NAME = webdav
 IMAGE_GROUP = linuxoid69
-IMAGE_TAG = 1.26.2-r0
-REVISION =
+IMAGE_TAG = 1.30.9-r0
+REVISION = -3
 DOCKER_REGISTRY = ghcr.io
 
 all:

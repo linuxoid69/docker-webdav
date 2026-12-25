@@ -1,10 +1,10 @@
-FROM alpine:3.20.0
+FROM alpine:3.25
 
 ARG DAV_VERSION
 
 ENV HTTP_DAV_EXT_VERSION=${DAV_VERSION}
 
-LABEL package.http_dav_ext.version="${HTTP_DAV_EXT_VERSION}" 
+LABEL package.http_dav_ext.version="${HTTP_DAV_EXT_VERSION}"
 
 RUN apk update \
     && apk add apache2-utils nginx nginx-mod-http-dav-ext==${HTTP_DAV_EXT_VERSION} \
